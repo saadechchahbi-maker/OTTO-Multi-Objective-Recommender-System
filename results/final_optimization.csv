@@ -1,0 +1,4 @@
+Version,Seconds_per_batch,Reduction_percent
+Original,97.34,0.0
+Cache - estimated,82.04,15.718101499897264
+Cache + Numba,70.95,27.111156770084243
