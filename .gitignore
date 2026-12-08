@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Large datasets
+data/
+*.jsonl
+*.parquet
+*.npy
+*.npz
+
+# Trained models and embeddings
+models/
+embeddings/
+*.model
+*.kv
+*.index
+
+# Inference artifacts
+checkpoints/
+predictions/
+submission.csv
+
+# Temporary files
+duckdb_temp/
+*.duckdb
+*.tmp
+*.log
+
+# Credentials and secrets
+.env
+.env.*
+kaggle.json
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
